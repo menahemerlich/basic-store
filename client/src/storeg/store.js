@@ -36,4 +36,11 @@ export const useStore = create((set) => ({
                 totalPrice: state.totalPrice - productToRemove.price,
             }
         }),
+
+    clearCart: () =>
+        set({
+            cartCards: [],
+            count: 0,
+            totalPrice: 0,
+        }),
 }))

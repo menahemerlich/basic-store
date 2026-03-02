@@ -10,8 +10,10 @@ function Cart() {
     return (
         <div>
             <Header />
-            <Summary/>
-            <Cards cards={cartCards} />
+            <Summary />
+            {cartCards.length > 0 ?
+                <Cards cards={cartCards} />
+                : <div>הסל ריק</div>}
         </div>
     )
 }
