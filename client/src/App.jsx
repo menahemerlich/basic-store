@@ -14,12 +14,14 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path='/' element={<Shop />} />
-        <Route path='/cart' element={<Cart />} />
-      </Routes>
-    </BrowserRouter>
+    <div className='body'>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/' element={<Shop />} />
+          <Route path='/cart' element={<Cart />} />
+        </Routes>
+      </BrowserRouter>
+    </div>
   )
 }
 

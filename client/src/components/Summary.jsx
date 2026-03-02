@@ -6,7 +6,7 @@ function Summary() {
   const totalPrice = useStore((state) => Number(state.totalPrice.toFixed(2)))
   const clearCart = useStore((state) => state.clearCart)
   return (
-    <div>
+    <div className='summary'>
       <p><b>Order summary</b></p>
       <p>Total items: {count}</p>
       <p>Total price: {totalPrice}$</p>

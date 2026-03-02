@@ -10,7 +10,7 @@ function CartButton({ card }) {
 
     return (
         <div>
-            <button
+            <button className={isInCart?"":"active"}
                 onClick={() =>
                     isInCart
                         ? removeFromCart(card.id)

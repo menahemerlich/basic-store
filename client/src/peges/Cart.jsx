@@ -3,6 +3,7 @@ import Header from '../components/Header'
 import { useStore } from '../storeg/store'
 import Cards from '../components/Cards';
 import Summary from '../components/Summary';
+import CartCards from '../components/CartCards';
 
 function Cart() {
     const cartCards = useStore((state) => state.cartCards)
@@ -10,10 +11,14 @@ function Cart() {
     return (
         <div>
             <Header />
-            <Summary />
-            {cartCards.length > 0 ?
-                <Cards cards={cartCards} />
-                : <div>הסל ריק</div>}
+            <div className='gtidCard'>
+                {cartCards.length > 0 ?
+                    <>
+                        <CartCards cards={cartCards} />
+                        <Summary />
+                    </>
+                    : <div id='empty'>Your cart is empty.</div>}
+            </div>
         </div>
     )
 }
