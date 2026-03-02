@@ -128,4 +128,9 @@
 }
 button:hover{
     background-color: #eddcc0;
+    color: black;
+}
+.active:hover{
+    transform: translateY(-3px);
+    opacity: 0.5;
 }
